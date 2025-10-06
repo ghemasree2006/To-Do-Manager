@@ -1,4 +1,4 @@
-# **User-Specific To-Do App with FastAPI & JWT Authentication**
+# **User-Specific To-Do Manager with FastAPI & JWT Authentication**
 
 A **secure, user-specific To-Do application** built with **FastAPI** and **SQLite**, featuring **JWT authentication** and a **simple web UI**. Each user can register, log in, and manage their personal tasks — creating, reading, updating, and deleting only their own todos.
 
